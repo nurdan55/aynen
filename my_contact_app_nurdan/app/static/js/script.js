@@ -1,0 +1,1 @@
+function sayfaYuklendi(){}; window.onload=sayfaYuklendi;

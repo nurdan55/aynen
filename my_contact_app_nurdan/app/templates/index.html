@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Doğanın Sesi</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header>
+    <div class="logo">Doğanın Sesi</div>
+    <nav><ul><li><a href="#giris">Anasayfa</a></li><li><a href="#yazi1">Yazılar</a></li><li><a href="#hakkinda">Hakkımızda</a></li></ul></nav>
+  </header>
+  <main>
+    <section id="giris" class="ana-bolum">
+      <h1>Sessizliğin Gizemi: Dünya'nın Unutulmuş Ormanları</h1>
+      <p>Bu belgesel tarzı blogda, dünyanın dört bir yanındaki el değmemiş ormanları ve bu ekosistemlerin içindeki yaşamı keşfediyoruz.</p>
+    </section>
+    <section id="yazi1" class="yazi-bolum">
+      <article>
+        <h2>Amazon: Yeşil Bir Okyanus</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF3PqZbAt1zO0SPTxQDKg3dyjhRoODqj7nZA&s" alt="Amazon Ormanları">
+        <p>Amazon Yağmur Ormanları, gezegenimizin akciğerleri olarak bilinir ve binlerce bitki ve hayvan türüne ev sahipliği yapar.</p>
+      </article>
+      <article>
+        <h2>Kuzey Kutup Dairelerinde Yaşam</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkRakY14SRlPJROah16VTr1XOouBX5t3DczQ&s" alt="Kuzey Kutbu Manzarası">
+        <p>Buzulların ve karlı tundraların arasında gizlenen yaşam, doğanın ne kadar dayanıklı olabileceğinin bir kanıtıdır.</p>
+      </article>
+    </section>
+    <section id="hakkinda" class="hakkimizda-bolum">
+      <h2>Hakkımızda</h2>
+      <p>Doğanın Sesi, doğa ve çevre üzerine bilgilendirici içerikler üreten amatör bir platformdur.</p>
+    </section>
+  </main>
+  <section id="contact" class="contact-card">
+    <h2>İletişim</h2>
+    {% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}<div class="flash">{% for category,msg in messages %}<div class="flash-item {{ category }}">{{ msg }}</div>{% endfor %}</div>{% endif %}{% endwith %}
+    <form action="{{ url_for('main.send') }}" method="POST">
+      <label>Adınız:<input type="text" name="name" required></label>
+      <label>E-posta:<input type="email" name="email" required></label>
+      <label>Mesajınız:<textarea name="message" required></textarea></label>
+      <button type="submit">Gönder</button>
+    </form>
+  </section>
+
+  <footer style="text-align:center; margin:40px 0;">
+    <a href="{{ url_for('main.admin_login') }}" class="admin-btn">🔐 Admin Giriş</a>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="tr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Giriş</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head>
+<body>
+<main class="page"><section class="card small"><h2>Yönetici Girişi</h2>{% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}<div class="flash">{% for category,msg in messages %}<div class="flash-item {{ category }}">{{ msg }}</div>{% endfor %}</div>{% endif %}{% endwith %}
+<form method="POST" class="form">
+  <label>Kullanıcı Adı<input type="text" name="username" required></label>
+  <label>Parola<input type="password" name="password" required></label>
+  <button type="submit" class="btn">Giriş</button>
+</form></section></main></body></html>

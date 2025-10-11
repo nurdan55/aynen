@@ -1,0 +1,3 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Panel</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head><body><main class="page"><section class="card wide"><h1>Gelen Mesajlar</h1><p><a class="btn small" href="{{ url_for('main.admin_logout') }}">Çıkış Yap</a></p>{% if messages %}<table class="msg-table"><thead><tr><th>#</th><th>Ad</th><th>E-posta</th><th>Mesaj</th></tr></thead><tbody>{% for m in messages %}<tr><td>{{ loop.index }}</td><td>{{ m.name }}</td><td>{{ m.email }}</td><td style="white-space:pre-wrap;">{{ m.message }}</td></tr>{% endfor %}</tbody></table>{% else %}<p>Henüz mesaj yok.</p>{% endif %}</section></main></body></html>
