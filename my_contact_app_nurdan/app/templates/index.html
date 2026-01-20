@@ -3,48 +3,123 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Doğanın Sesi</title>
+  <title>KazanQuiz - Bilgi Yarışması Platformu</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-  <header>
-    <div class="logo">Doğanın Sesi</div>
-    <nav><ul><li><a href="#giris">Anasayfa</a></li><li><a href="#yazi1">Yazılar</a></li><li><a href="#hakkinda">Hakkımızda</a></li></ul></nav>
+  <header class="site-header">
+    <div class="logo">KazanQuiz</div>
+    <nav>
+      <ul>
+        <li><a href="#hero">Anasayfa</a></li>
+        <li><a href="#ozellikler">Özellikler</a></li>
+        <li><a href="#kazanc">Kazanç Planı</a></li>
+        <li><a href="#on-kayit">Ön Kayıt</a></li>
+      </ul>
+    </nav>
   </header>
+
   <main>
-    <section id="giris" class="ana-bolum">
-      <h1>Sessizliğin Gizemi: Dünya'nın Unutulmuş Ormanları</h1>
-      <p>Bu belgesel tarzı blogda, dünyanın dört bir yanındaki el değmemiş ormanları ve bu ekosistemlerin içindeki yaşamı keşfediyoruz.</p>
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <p class="badge">Yeni Nesil Bilgi Yarışması</p>
+        <h1>KazanQuiz ile bilgini yarıştır, ödül havuzunu büyüt.</h1>
+        <p class="lead">Kısa oyunlar, günlük görevler ve arkadaş kapışmalarıyla kullanıcıları bağlı tutan mobil uyumlu bir yarışma platformu tasarladık.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#on-kayit">Ön Kayıt</a>
+          <a class="ghost-btn" href="#kazanc">Kazanç Modeli</a>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-card">
+            <h3>5 dk</h3>
+            <p>Hızlı yarışma formatı</p>
+          </div>
+          <div class="stat-card">
+            <h3>7/24</h3>
+            <p>Günlük görev döngüsü</p>
+          </div>
+          <div class="stat-card">
+            <h3>+3</h3>
+            <p>Gelir kanalı</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>Oyun Akışı</h2>
+        <ol>
+          <li>Günlük ücretsiz yarışmaya katıl.</li>
+          <li>Doğru cevaplarla puan ve rozet topla.</li>
+          <li>Arkadaşlarınla haftalık ligde yarış.</li>
+          <li>Premium tur ile ödül havuzunu büyüt.</li>
+        </ol>
+      </div>
     </section>
-    <section id="yazi1" class="yazi-bolum">
-      <article>
-        <h2>Amazon: Yeşil Bir Okyanus</h2>
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF3PqZbAt1zO0SPTxQDKg3dyjhRoODqj7nZA&s" alt="Amazon Ormanları">
-        <p>Amazon Yağmur Ormanları, gezegenimizin akciğerleri olarak bilinir ve binlerce bitki ve hayvan türüne ev sahipliği yapar.</p>
-      </article>
-      <article>
-        <h2>Kuzey Kutup Dairelerinde Yaşam</h2>
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkRakY14SRlPJROah16VTr1XOouBX5t3DczQ&s" alt="Kuzey Kutbu Manzarası">
-        <p>Buzulların ve karlı tundraların arasında gizlenen yaşam, doğanın ne kadar dayanıklı olabileceğinin bir kanıtıdır.</p>
-      </article>
+
+    <section id="ozellikler" class="section-grid">
+      <div class="card">
+        <h2>Öne Çıkan Özellikler</h2>
+        <ul class="feature-list">
+          <li><strong>Günlük görevler:</strong> Kullanıcıları her gün geri getirir.</li>
+          <li><strong>Canlı ligler:</strong> Haftalık sıralama ile rekabeti artırır.</li>
+          <li><strong>Ödül havuzu:</strong> Sponsor destekli ödüller.</li>
+          <li><strong>Seviye sistemi:</strong> Oyun içi motivasyonu artırır.</li>
+        </ul>
+      </div>
+      <div class="card highlight">
+        <h2>Hedef Kitle</h2>
+        <p>18-35 yaş arası, mobil oyun seven ve hızlı içerik tüketen kullanıcılar.</p>
+        <div class="tag-row">
+          <span>#Eğlence</span>
+          <span>#Rekabet</span>
+          <span>#Ödül</span>
+        </div>
+      </div>
     </section>
-    <section id="hakkinda" class="hakkimizda-bolum">
-      <h2>Hakkımızda</h2>
-      <p>Doğanın Sesi, doğa ve çevre üzerine bilgilendirici içerikler üreten amatör bir platformdur.</p>
+
+    <section id="kazanc" class="section-split">
+      <div class="card">
+        <h2>Nasıl Para Kazanılacak?</h2>
+        <ol class="money-list">
+          <li>
+            <strong>Reklam Geliri:</strong> Ücretsiz tur aralarında kısa video reklamları. Kullanıcılar ödül karşılığı izler.
+          </li>
+          <li>
+            <strong>Premium Biletler:</strong> Reklamsız deneyim + ekstra lig girişleri için haftalık abonelik.
+          </li>
+          <li>
+            <strong>Sponsorlu Sorular:</strong> Markalar kendi ürünleriyle ilgili sorular yayınlar, görünürlük satın alır.
+          </li>
+          <li>
+            <strong>Ortaklık/Referans:</strong> Eğitici uygulamalara yönlendirme ile affiliate geliri.
+          </li>
+        </ol>
+      </div>
+      <div class="card">
+        <h2>Yol Haritası</h2>
+        <ul class="timeline">
+          <li><strong>Ay 1:</strong> MVP ve soru bankası oluşturma.</li>
+          <li><strong>Ay 2:</strong> Influencer tanıtımları + beta test.</li>
+          <li><strong>Ay 3:</strong> Sponsorlu ligler ve reklam anlaşmaları.</li>
+          <li><strong>Ay 4:</strong> Premium üyelik ve ödül havuzu ölçekleme.</li>
+        </ul>
+      </div>
     </section>
   </main>
-  <section id="contact" class="contact-card">
-    <h2>İletişim</h2>
+
+  <section id="on-kayit" class="contact-card">
+    <h2>Ön Kayıt & İş Birliği</h2>
+    <p>Yayınlandığında ilk bildirimleri almak veya sponsor olmak için bize yazın.</p>
     {% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}<div class="flash">{% for category,msg in messages %}<div class="flash-item {{ category }}">{{ msg }}</div>{% endfor %}</div>{% endif %}{% endwith %}
     <form action="{{ url_for('main.send') }}" method="POST">
       <label>Adınız:<input type="text" name="name" required></label>
       <label>E-posta:<input type="email" name="email" required></label>
-      <label>Mesajınız:<textarea name="message" required></textarea></label>
+      <label>Mesajınız:<textarea name="message" required placeholder="Örn: Beta tester olmak istiyorum"></textarea></label>
       <button type="submit">Gönder</button>
     </form>
   </section>
 
-  <footer style="text-align:center; margin:40px 0;">
+  <footer class="site-footer">
+    <p>KazanQuiz © 2024 • Oyun fikri tanıtım sayfası</p>
     <a href="{{ url_for('main.admin_login') }}" class="admin-btn">🔐 Admin Giriş</a>
   </footer>
 
